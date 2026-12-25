@@ -1,0 +1,10 @@
+name: My First Pipeline
+
+on: [push]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "My first CI pipeline worked!"
